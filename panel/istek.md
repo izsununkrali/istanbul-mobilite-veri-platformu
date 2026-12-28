@@ -2,8 +2,8 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
+① Panelde baktığım sayfanın adresi: kesfet.html#hat-M2:Taksim
+② Orada gördüğüm şey: Ocak-Mart 2024 döneminde Taksim istasyonunun en kalabalık günü 1 Ocak. O gün 49.754 geçiş var.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
