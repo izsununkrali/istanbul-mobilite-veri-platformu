@@ -1,3 +1,4 @@
+
 -- Panelin yolculuk tablosu: haftanın her günü ve her ulaşım türü için bir satır.
 -- Kolonlar: gun, tur (Raylı, Karayolu, Deniz) ve o gün o türle yapılan yolculuk sayısı (yolculuk).
 -- Bu modeli bir AI asistanı yazdı. Model hata vermeden çalışıyor; sayının doğru olup olmadığını denetim söylüyor.
@@ -11,6 +12,6 @@ select transition_date                    as gun,
          when 'OTOYOL' then 'Karayolu'
          when 'DENİZ'  then 'Deniz'
        end                                as tur,
-       sum(number_of_passenger)::bigint   as yolculuk
+       sum(number_of_passage)::bigint     as yolculuk
 from {{ ref('toplu_gece') }}
 group by gun, tur
