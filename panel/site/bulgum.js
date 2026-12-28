@@ -21,7 +21,7 @@ bulgu(async () => {
     baslik: "8 Mart’ta Taksim geçişleri düştü",
     metin: [
       `Taksim metro istasyonunda diğer olağan cuma günlerinde ortalama ${sayi(olagan)} geçiş yapıldı. ${tarih(gunler[hedef].gun)} günü ise bu sayı ${sayi(gecis[hedef])} oldu.`,
-      `Dünya Kadınlar Günü'ndeki geçiş sayısı, diğer olağan cuma günlerinin ortalamasından yüzde ${sayi(dusus, 1)} daha düşük kaldı.`,
+      `Dünya Kadınlar Günü'ndeki geçiş sayısı, diğer olağan cuma günlerinin ortalamasından yüzde ${sayi(dusus, 1)} daha düşük kaldı. Metro İstanbul'un duyurusuna göre istasyon o gün Valilik kararıyla saat 14.00'te kapatıldı. Bu kısıtlama düşüşü açıklayan önemli bir etkendir.`,
     ],
     cubuk: {
       etiketler: cumalar.map(g => tarih(g.gun)),
@@ -37,6 +37,6 @@ bulgu(async () => {
         ["Diğer olağan cumalar", "#c3cbe0"],
       ],
     },
-    not: "Ocak-Mart 2024, M2 Taksim istasyonu turnike geçişleri. Yarıyıl tatili ve Ramazan hariç.",
+    not: "Ocak-Mart 2024, M2 Taksim istasyonu turnike geçişleri. Yarıyıl tatili ve Ramazan hariç. Kaynak: Metro İstanbul, 8 Mart 2024. https://www.metro.istanbul/duyuru/detay/valilik-karari-ile-isletmeye-kapatilacak-istasyon-070324",
   };
 });

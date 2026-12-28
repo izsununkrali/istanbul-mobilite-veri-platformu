@@ -5,6 +5,8 @@
 ① Panelde baktığım sayfanın adresi: kesfet.html#hat-M2:Taksim
 ② Orada gördüğüm şey: 8 Mart 2024 tarihinde Taksim istasyonunda 11.898 geçiş gerçekleşmiş. Diğer olağan cuma günlerinin ortalaması 40.203 geçiş. 8 Mart'taki geçiş sayısı bu ortalamadan yüzde 70,4 daha düşük.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+Metro İstanbul'un resmi duyurusuna göre Taksim istasyonu İstanbul Valiliği kararıyla 8 Mart 2024 saat 14.00 itibarıyla kapatılmıştır. Bu kısıtlama düşüşü açıklayan önemli bir etkendir.
+Kaynak: https://www.metro.istanbul/duyuru/detay/valilik-karari-ile-isletmeye-kapatilacak-istasyon-070324
 
 ## Bölümde olacaklar
 
