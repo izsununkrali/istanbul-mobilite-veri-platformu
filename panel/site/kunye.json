@@ -1,8 +1,8 @@
 {
-  "ad": "izsununkrali",
-  "unvan": "",
-  "linkedin": "",
+  "ad": "Ahmet YURDAL",
+  "unvan": "AY STAR TECH Kurucusu ve Sahibi | BT Sistem Yöneticisi | Veri Mühendisliği, Bulut Teknolojileri ve Yapay Zekâ",
+  "linkedin": "https://www.linkedin.com/in/ahmet-yurdal/",
   "github": "https://github.com/izsununkrali/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Yolculuk verilerinde sistem hata vermeden yanlış sayıları hesaplıyordu. Veri kalite testleriyle sorunu tespit edip doğru sütunu kullanarak düzelttim ve tüm kontrolleri başarıyla tamamladım.",
+  "karar": "Raporların yalnızca veriler tamamlandıktan ve kalite kontrollerinden geçtikten sonra oluşturulmasını tercih ettim. Böylece eksik veya hatalı verilerin platformda yayınlanmasını önledim."
 }
