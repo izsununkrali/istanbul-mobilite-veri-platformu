@@ -3,10 +3,8 @@
 ## Bulgum
 
 ① Panelde baktığım sayfanın adresi: kesfet.html#hat-M2:Taksim
-② Orada gördüğüm şey: Ocak-Mart 2024 döneminde Taksim istasyonunun en kalabalık günü 1 Ocak. O gün 49.754 geçiş var.
+② Orada gördüğüm şey: 8 Mart 2024 tarihinde Taksim istasyonunda 11.898 geçiş gerçekleşmiş. Diğer olağan cuma günlerinin ortalaması 40.203 geçiş. 8 Mart'taki geçiş sayısı bu ortalamadan yüzde 70,4 daha düşük.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
-
-Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
 ## Bölümde olacaklar
 
