@@ -37,6 +37,6 @@ bulgu(async () => {
         ["Diğer olağan cumalar", "#c3cbe0"],
       ],
     },
-    not: "Ocak-Mart 2024, M2 Taksim istasyonu turnike geçişleri. Yarıyıl tatili ve Ramazan hariç. Kaynak: Metro İstanbul, 8 Mart 2024. https://www.metro.istanbul/duyuru/detay/valilik-karari-ile-isletmeye-kapatilacak-istasyon-070324",
+    not: "Ocak-Mart 2024, M2 Taksim istasyonu turnike geçişleri. Yarıyıl tatili ve Ramazan hariç. Kaynak: Metro İstanbul, 8 Mart 2024.",
   };
 });
